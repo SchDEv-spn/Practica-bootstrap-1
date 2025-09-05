@@ -1,17 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Practica de Bosststrap - grid system</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="css/style.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 </head>
+
 <body>
 
 
+    <section>
+
+        <div class="container">
+            <h2>Columnas sin Numeros - no adaptables</h2>
+            <p>Si usamos solo la clase col va a dividir en partes iguales hasta un total de 12, sin cambiar segun el
+                tamano de pantalla</p>
+            <div class="row">
+                <div class="col box">1</div>
+                <div class="col box">2</div>
+                <div class="col box">3</div>
+            </div>
+            <h2>Columnas con numero no adpatables</h2>
+            <p>I usamos la clase COl- acompanado de un nmero dividimos la fila en columnas tenienda en cuenta que 12 es
+                el 100%,
+                si necesitamos dos colummas iguales agregamos el numero 6, y asi sucesivamnete, esto no va a cambiar sin
+                importar el tamano de la pantalla
+            </p>
+            <div class="row">
+                <div class="col-6 box">1</div>
+                <div class="col-6 box">2</div>
+                <div class="col-4 box">3</div>
+                <div class="col-8 box">4</div>
+                <div class="col-8 box">5</div>
+                <div class="col-2 box">6</div>
+                <div class="col-2 box">7</div>
+                <div class="col-12 box">8</div>
+
+            </div>
+            <h2>columnas Adpatables lg</h2>
+            <p>SI usamos la clase "col-lg-" acompanado de un numero dividiremos al igual que sucedio anteiormente la
+                fila en posbles s12 columnas segun llo requiera el dise;o , pero al ser adaptabes llegaran hasta un
+                dimension de 992px de tamano minimo y alli sin importar el numero que acompane la columna pasara a ser
+                12 por asi decirlo</p>
+            <div class="row">
+                <div class="col-lg-6 box">1</div>
+                <div class="col-lg-6 box">2</div>
+                <div class="col-lg-4 box">3</div>
+                <div class="col-lg-4 box">4</div>
+                <div class="col-lg-4 box">5</div>
+            </div>
+            <h2>Columnas Adaptables md</h2>
+            <p>SI usamos la clase "col-md-" acompanado de un numero dividiremos al igual que sucedio anteiormente la
+                fila en posbles s12 columnas segun llo requiera el dise;o , pero al ser adaptabes llegaran hasta un
+                dimension de 768px de tamano minimo y alli sin importar el numero que acompane la columna pasara a ser
+                12 por asi decirlo
+            </p>
+            <div class="row">
+                <div class="col-md-3 box">1</div>
+                <div class="col-md-6 box">2</div>
+                <div class="col-md-3 box">3</div>
+                <div class="col-md-7 box">4</div>
+                <div class="col-md-5 box">5</div>
+            </div>
+            <h2>Columnas Adaptables Sm</h2>
+            <p>SI usamos la clase "col-md-" acompanado de un numero dividiremos al igual que sucedio anteiormente la
+                fila en posbles s12 columnas segun llo requiera el dise;o , pero al ser adaptabes llegaran hasta un
+                dimension de 576px de tamano minimo y alli sin importar el numero que acompane la columna pasara a ser
+                12 por asi decirlo
+            </p>
+            <div class="row">
+                <div class="col-sm-6 box"></div>
+                <div class="col-sm-6 box"></div>
+            </div>
+            <h2>Columnas Adaptables mixtas responsive ideal</h2>
+            <p>Si queremos columnas que se adapten de diferentes maneras (mixtas) alas posibles resoluciones de pantallas podemos agregar mas de una clase (cOl) segun sea el caso. 
+                ejemplo (col-lg-6 col-md-4 col-sm-3)
+            </p>
+            <div class="row">
+                <div class="col-lg-2 col-md-4 col-sm-6 box">1</div>
+                <div class="col-lg-2 col-md-4 col-sm-6 box">2</div>
+                <div class="col-lg-2 col-md-4 col-sm-6 box">3</div>
+                <div class="col-lg-2 col-md-4 col-sm-6 box">4</div>
+                <div class="col-lg-2 col-md-4 col-sm-6 box">5</div>
+                <div class="col-lg-2 col-md-4 col-sm-6 box">6</div>
+            </div>
+
+        </div>
+    </section>
 
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
 </body>
+
 </html>
